@@ -1,8 +1,3 @@
 {
-  "minimumVersion": "2.0",
-  "notice": {
-    "id": "1793856674",
-    "text": "عطل في نظام المواقيت",
-    "kind": "warning"
-  }
+  "minimumVersion": "2.0"
 }

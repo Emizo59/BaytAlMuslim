@@ -1,3 +1,4 @@
 {
-  "minimumVersion": "2.1"
+  "minimumVersion": "2.1",
+  "graceDays": 3
 }
